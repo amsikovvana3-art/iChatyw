@@ -13,6 +13,7 @@ const app = express();
 const PORT = Number(process.env.PORT || 3000);
 const SESSION_DAYS = Math.max(1, Math.min(90, Number(process.env.SESSION_DAYS || 30)));
 const DB_DIR = path.join(__dirname, 'data');
+require('fs').mkdirSync(DB_DIR, { recursive: true });
 const db = new Database(path.join(DB_DIR, 'ichat.db'));
 db.pragma('journal_mode = WAL');
 db.pragma('foreign_keys = ON');
