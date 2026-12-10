@@ -76,7 +76,21 @@
   <section class="auth-card">
     <div class="auth-brand"><img src="/icon.png" alt="">i<span style="color:#aab8ff">Chat</span></div>
     <h1 id="authTitle">Создай свой iChat</h1><p id="authDesc">Подтверди почту — и можно общаться.</p>
-    <div class="auth-tabs" id="authTabs"><button id="registerTab" class="active" type="button">Регистрация</button><button id="loginTab" type="button">Вход</button></div>
+    <div class="auth-tabs" id="authTabs">
+  <button id="registerTab"
+    class="active"
+    type="button"
+    onclick="setAuthMode('register')">
+    Регистрация
+  </button>
+
+  <button id="loginTab"
+    type="button"
+    onclick="setAuthMode('login')">
+    Вход
+  </button>
+    </div>
+    <button id="registerTab" class="active" type="button">Регистрация</button><button id="loginTab" type="button">Вход</button></div>
     <form class="auth-fields" id="authForm">
       <div class="field"><label for="authEmail">Электронная почта</label><input id="authEmail" type="email" autocomplete="email" placeholder="name@example.com" maxlength="254" required></div>
       <div class="field" id="usernameWrap"><label for="authUsername">Имя пользователя</label><input id="authUsername" autocomplete="username" placeholder="например, alex_01" maxlength="20"></div>
